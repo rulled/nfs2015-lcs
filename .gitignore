@@ -1,0 +1,12 @@
+# Local research, screenshots, installers, and generated output.
+/work/
+/dist/
+/test-results/
+*.rar
+*.7z
+*.zip
+*.pyc
+__pycache__/
+.venv/
+.env
+*.log
